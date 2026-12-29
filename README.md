@@ -1,7 +1,11 @@
-# PL Grúas — web
+# Grúas PL · Asistencia en carretera
 
-Web estática (HTML + CSS, sin dependencias) para el servicio de grúa 24h en Barcelona.
-Publicada con GitHub Pages desde la rama `main`.
+**[Visitar gruaspl.es](https://gruaspl.es/)**
+
+Web multilingüe para un servicio de grúa 24 horas en Barcelona y alrededores. Facilita el contacto inmediato por teléfono y WhatsApp, con páginas de servicios y zonas de cobertura, preguntas frecuentes, SEO local y navegación adaptada a móviles.
+
+**Tecnologías:** HTML, CSS, JavaScript y un generador estático en Python. Publicada mediante GitHub Pages desde `main`. El generador y las comprobaciones ayudan a mantener las páginas, los enlaces, las rutas de idiomas y los datos estructurados coherentes.
+
 
 ## Editar y regenerar
 1. Cambia la CONFIGURACIÓN en `build.py` (dominio, teléfono, servicios, zonas…).
